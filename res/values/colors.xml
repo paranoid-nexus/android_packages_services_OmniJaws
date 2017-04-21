@@ -21,5 +21,6 @@
     <color name="colorPrimaryDark">@*android:color/primary_dark_material_dark</color>
     <color name="colorAccent">@*android:color/accent_material_dark</color>
 
+    <color name="widget_text_color">@android:color/white</color>
 </resources>
 
