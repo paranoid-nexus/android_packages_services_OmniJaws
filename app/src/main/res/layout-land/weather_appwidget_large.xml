@@ -16,7 +16,8 @@
 -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <LinearLayout
         android:id="@android:id/background"
@@ -61,7 +62,8 @@
                         android:layout_width="@dimen/widget_large_image_size"
                         android:layout_height="@dimen/widget_large_image_size"
                         android:layout_gravity="center_vertical"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
                     <TextView
                         android:id="@+id/current_data"
@@ -98,7 +100,8 @@
                             android:id="@+id/current_wind_image"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_gravity="center_vertical" />
+                            android:layout_gravity="center_vertical"
+                            />
 
                         <TextView
                             android:id="@+id/current_wind"
@@ -114,7 +117,8 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_gravity="center_vertical"
-                            android:paddingStart="8dp" />
+                            android:paddingStart="8dp"
+                            />
 
                         <TextView
                             android:id="@+id/current_wind_direction"
@@ -130,7 +134,8 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_gravity="center_vertical"
-                            android:paddingStart="8dp" />
+                            android:paddingStart="8dp"
+                            />
 
                         <TextView
                             android:id="@+id/current_humidity"
@@ -178,7 +183,8 @@
                         android:layout_width="@dimen/widget_wide_image_size"
                         android:layout_height="@dimen/widget_wide_image_size"
                         android:layout_gravity="center_horizontal"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
                     <TextView
                         android:id="@+id/forecast_data_0"
@@ -211,7 +217,8 @@
                         android:layout_width="@dimen/widget_wide_image_size"
                         android:layout_height="@dimen/widget_wide_image_size"
                         android:layout_gravity="center_horizontal"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
                     <TextView
                         android:id="@+id/forecast_data_1"
@@ -244,7 +251,8 @@
                         android:layout_width="@dimen/widget_wide_image_size"
                         android:layout_height="@dimen/widget_wide_image_size"
                         android:layout_gravity="center_horizontal"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
                     <TextView
                         android:id="@+id/forecast_data_2"
@@ -277,7 +285,8 @@
                         android:layout_width="@dimen/widget_wide_image_size"
                         android:layout_height="@dimen/widget_wide_image_size"
                         android:layout_gravity="center_horizontal"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
 
                     <TextView
@@ -311,7 +320,8 @@
                         android:layout_width="@dimen/widget_wide_image_size"
                         android:layout_height="@dimen/widget_wide_image_size"
                         android:layout_gravity="center_horizontal"
-                        android:scaleType="centerInside" />
+                        android:scaleType="centerInside"
+                        />
 
 
                     <TextView
